@@ -1,0 +1,915 @@
+<!--
+=======================================================================
+  SPEED UP ENERJİ İÇECEĞİ — PRODUCTION-READY application/ld+json
+  Gerçek site yapısına göre yazılmıştır:
+  - 7 Dil: tr, en, de, fr, es, pt, id
+  - İç sayfalar: urunler, kurumsal, ihracat, surdurulebilirlik,
+    iletisim, yasal, saglik-sss
+  - dil.js ile dinamik inject sistemi
+  - Sitemap.xml URL yapısına uygun
+=======================================================================
+-->
+
+<!-- ================================================================
+     BÖLÜM 1: TEMEL ORGANİZASYON + WEBSİTE
+     Her sayfanın <head>'ine eklenir, tüm sayfalar için geçerlidir.
+     @id referansları ile diğer şemalar buna bağlanır.
+================================================================= -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.speedup.com/#organization",
+      "name": "Speed Up",
+      "legalName": "Ulu Trading - UluFood Şirketler Grubu",
+      "url": "https://www.speedup.com",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://www.speedup.com/#logo",
+        "url": "https://www.speedup.com/assets/images/logo.png",
+        "width": 400,
+        "height": 120,
+        "caption": "Speed Up Energy Drink Logo"
+      },
+      "image": { "@id": "https://www.speedup.com/#logo" },
+      "description": "Speed Up, Ulu Trading-UluFood Şirketler Grubu bünyesinde 2010'dan bu yana üretilen, 45'ten fazla ülkede ve 6 kıtada dağıtılan global bir enerji içeceği markasıdır. Günlük 1.500.000+ adet kutu kapasitesiyle Türkiye'de AB standartlarında üretim yapmaktadır.",
+      "foundingDate": "2010",
+      "foundingLocation": {
+        "@type": "Place",
+        "addressCountry": "TR",
+        "addressLocality": "İstanbul"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "İstanbul",
+        "addressCountry": "TR"
+      },
+      "email": "export@speedup.com",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "export sales",
+          "email": "export@speedup.com",
+          "availableLanguage": ["Turkish","English","German","French","Spanish","Portuguese","Indonesian"],
+          "areaServed": "Worldwide"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/speedupenergydrink",
+        "https://www.facebook.com/speedupenergydrink",
+        "https://www.linkedin.com/company/speedup-energy",
+        "https://www.youtube.com/@speedupenergydrink",
+        "https://www.tiktok.com/@speedupenergydrink"
+      ],
+      "brand": {
+        "@type": "Brand",
+        "name": "Speed Up",
+        "slogan": "Unleash Your Energy"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Speed Up Ürün Kataloğu",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Speed Up Classic 500ml" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Speed Up Classic 250ml" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Speed Up Pink Strawberry 250ml" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Speed Up Ginger & Lemon 250ml" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Speed Up Sugarfree 250ml" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Speed Up Premium 330ml" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Speed Up ISO-Fruit 500ml" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Product", "name": "Speed Up ISO-Citrus 500ml" } }
+        ]
+      },
+      "numberOfEmployees": { "@type": "QuantitativeValue", "minValue": 100, "maxValue": 500 },
+      "areaServed": { "@type": "Place", "name": "Worldwide" },
+      "award": "FSSC 22000, HACCP, IFS Food, Helal Sertifikası"
+    },
+
+    {
+      "@type": "WebSite",
+      "@id": "https://www.speedup.com/#website",
+      "url": "https://www.speedup.com",
+      "name": "Speed Up Energy Drink",
+      "description": "Speed Up — 45+ ülkede dağıtılan global enerji içeceği markası. Enerji, Gazoz ve İzotonik ürün gamı.",
+      "publisher": { "@id": "https://www.speedup.com/#organization" },
+      "inLanguage": ["tr","en","de","fr","es","pt","id"],
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://www.speedup.com/urunler/index.html?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}
+</script>
+
+
+<!-- ================================================================
+     BÖLÜM 2: ÜRÜNLER SAYFASI
+     /urunler/index.html — dil.js ile çeviri uygulanıyor
+     Gerçek ürün verileri dil.js'den alınmıştır.
+================================================================= -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.speedup.com/urunler/index.html#webpage",
+      "url": "https://www.speedup.com/urunler/index.html",
+      "name": "Ürünler | Limitsiz Enerji — Speed Up",
+      "description": "Speed Up ürün ailesi: Classic, Pink Strawberry, Ginger & Lemon, Sugarfree, Premium enerji içecekleri; Orange, Apple, Cola, Strawberry, Lemon, Pineapple, Pomegranate, Mango, Mulberry gazozlar; ISO-Fruit ve ISO-Citrus izotonik spor içecekleri.",
+      "isPartOf": { "@id": "https://www.speedup.com/#website" },
+      "about": { "@id": "https://www.speedup.com/#organization" },
+      "publisher": { "@id": "https://www.speedup.com/#organization" },
+      "inLanguage": "tr",
+      "dateModified": "2026-03-11",
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.speedup.com/tr/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "Ürünler", "item": "https://www.speedup.com/urunler/index.html" }
+        ]
+      }
+    },
+
+    {
+      "@type": "ItemList",
+      "@id": "https://www.speedup.com/urunler/index.html#productlist",
+      "name": "Speed Up Enerji İçeceği Ürün Gamı",
+      "description": "Speed Up'ın Enerji, Gazoz ve İzotonik ürün kategorileri.",
+      "url": "https://www.speedup.com/urunler/index.html",
+      "numberOfItems": 17,
+      "itemListElement": [
+
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Product",
+            "name": "Speed Up Classic Energy 500ml",
+            "description": "Saf enerji, yüksek odak ve klasik lezzet. Kafein 150mg/L, taurin 800mg/L, B vitamini kompleksi.",
+            "brand": { "@type": "Brand", "name": "Speed Up" },
+            "manufacturer": { "@id": "https://www.speedup.com/#organization" },
+            "image": "https://www.speedup.com/assets/images/can_mockup.png",
+            "sku": "SPU-CLS-500",
+            "color": "Kırmızı",
+            "additionalProperty": [
+              { "@type": "PropertyValue", "name": "Hacim", "value": "500ml" },
+              { "@type": "PropertyValue", "name": "Kafein", "value": "150mg/L" },
+              { "@type": "PropertyValue", "name": "Taurin", "value": "800mg/L" },
+              { "@type": "PropertyValue", "name": "Kalori (100ml)", "value": "59 kcal" },
+              { "@type": "PropertyValue", "name": "Şeker (100ml)", "value": "14g" }
+            ],
+            "nutrition": {
+              "@type": "NutritionInformation",
+              "servingSize": "100ml",
+              "calories": "59 calories",
+              "sugarContent": "14g",
+              "carbohydrateContent": "14g",
+              "fatContent": "0g",
+              "proteinContent": "0g",
+              "sodiumContent": "0.06g"
+            },
+            "offers": {
+              "@type": "Offer",
+              "availability": "https://schema.org/InStock",
+              "seller": { "@id": "https://www.speedup.com/#organization" }
+            },
+            "keywords": "enerji içeceği, energy drink, kafein, taurin, klasik"
+          }
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Product",
+            "name": "Speed Up Classic Energy 250ml",
+            "description": "Hızlı enerji için ikonik klasik lezzet. 250ml kutu.",
+            "brand": { "@type": "Brand", "name": "Speed Up" },
+            "manufacturer": { "@id": "https://www.speedup.com/#organization" },
+            "image": "https://www.speedup.com/assets/images/can-250.png",
+            "sku": "SPU-CLS-250",
+            "additionalProperty": [
+              { "@type": "PropertyValue", "name": "Hacim", "value": "250ml" },
+              { "@type": "PropertyValue", "name": "Kafein", "value": "150mg/L" }
+            ],
+            "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "seller": { "@id": "https://www.speedup.com/#organization" } }
+          }
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Product",
+            "name": "Speed Up Pink Strawberry 250ml",
+            "description": "Çilek ve taze karpuz notalarıyla ferahlatıcı enerji. Doğal çilek ve karpuz aromaları.",
+            "brand": { "@type": "Brand", "name": "Speed Up" },
+            "manufacturer": { "@id": "https://www.speedup.com/#organization" },
+            "image": "https://www.speedup.com/assets/images/can-pink.png",
+            "sku": "SPU-PINK-250",
+            "color": "Pembe",
+            "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "seller": { "@id": "https://www.speedup.com/#organization" } }
+          }
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "Product",
+            "name": "Speed Up Ginger & Lemon 250ml",
+            "description": "Doğal zencefil özü ve keskin limon ferahlığı. Düşük şeker, yüksek enerji.",
+            "brand": { "@type": "Brand", "name": "Speed Up" },
+            "manufacturer": { "@id": "https://www.speedup.com/#organization" },
+            "image": "https://www.speedup.com/assets/images/can-ginger.png",
+            "sku": "SPU-GING-250",
+            "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "seller": { "@id": "https://www.speedup.com/#organization" } }
+          }
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "Product",
+            "name": "Speed Up Sugarfree 250ml",
+            "description": "Şekersiz ve kalorisiz, saf performans odaklı enerji içeceği. Sukraloz ve Asesülfam K ile tatlandırılmıştır.",
+            "brand": { "@type": "Brand", "name": "Speed Up" },
+            "manufacturer": { "@id": "https://www.speedup.com/#organization" },
+            "image": "https://www.speedup.com/assets/images/can-sf.png",
+            "sku": "SPU-SF-250",
+            "additionalProperty": [
+              { "@type": "PropertyValue", "name": "Şeker", "value": "0g" },
+              { "@type": "PropertyValue", "name": "Kalori (100ml)", "value": "3 kcal" }
+            ],
+            "nutrition": {
+              "@type": "NutritionInformation",
+              "servingSize": "100ml",
+              "calories": "3 calories",
+              "sugarContent": "0g",
+              "carbohydrateContent": "0.1g"
+            },
+            "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "seller": { "@id": "https://www.speedup.com/#organization" } }
+          }
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "Product",
+            "name": "Speed Up Premium 330ml",
+            "description": "Üst segment enerji deneyimi, özel vitamin kompleksi ve premium aroma. 330ml altın kutu.",
+            "brand": { "@type": "Brand", "name": "Speed Up" },
+            "manufacturer": { "@id": "https://www.speedup.com/#organization" },
+            "image": "https://www.speedup.com/assets/images/can-premium.png",
+            "sku": "SPU-PREM-330",
+            "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "seller": { "@id": "https://www.speedup.com/#organization" } }
+          }
+        },
+
+        {
+          "@type": "ListItem", "position": 7,
+          "item": {
+            "@type": "Product", "name": "Speed Up Soda Orange 330ml",
+            "description": "Gerçek portakal özleri içeren meyveli gazoz. Kafeinsiz, doğal kaynaklı.",
+            "brand": { "@type": "Brand", "name": "Speed Up" },
+            "manufacturer": { "@id": "https://www.speedup.com/#organization" },
+            "image": "https://www.speedup.com/assets/images/soda-orange.png", "sku": "SPU-SOD-ORA-330",
+            "nutrition": { "@type": "NutritionInformation", "servingSize": "100ml", "calories": "45 calories", "sugarContent": "11.12g" },
+            "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "seller": { "@id": "https://www.speedup.com/#organization" } }
+          }
+        },
+
+        {
+          "@type": "ListItem", "position": 8,
+          "item": {
+            "@type": "Product", "name": "Speed Up Soda Apple 330ml",
+            "description": "Yeşil elmanın canlandırıcı ve doğal tadı. 50 kcal/100ml, kafeinsiz.",
+            "brand": { "@type": "Brand", "name": "Speed Up" },
+            "manufacturer": { "@id": "https://www.speedup.com/#organization" },
+            "image": "https://www.speedup.com/assets/images/soda-apple.png", "sku": "SPU-SOD-APP-330",
+            "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "seller": { "@id": "https://www.speedup.com/#organization" } }
+          }
+        },
+
+        {
+          "@type": "ListItem", "position": 9,
+          "item": {
+            "@type": "Product", "name": "Speed Up Soda Cola 330ml",
+            "description": "Özel formüllü, yüksek asitli klasik kola lezzeti. 42 kcal/100ml.",
+            "brand": { "@type": "Brand", "name": "Speed Up" },
+            "manufacturer": { "@id": "https://www.speedup.com/#organization" },
+            "image": "https://www.speedup.com/assets/images/soda-cola.png", "sku": "SPU-SOD-COL-330",
+            "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "seller": { "@id": "https://www.speedup.com/#organization" } }
+          }
+        },
+
+        {
+          "@type": "ListItem", "position": 10,
+          "item": {
+            "@type": "Product", "name": "Speed Up Soda Pomegranate 330ml",
+            "description": "Doğal nar özleriyle zenginleşmiş Anadolu kırmızısı gazoz.",
+            "brand": { "@type": "Brand", "name": "Speed Up" },
+            "manufacturer": { "@id": "https://www.speedup.com/#organization" },
+            "image": "https://www.speedup.com/assets/images/soda-nar.png", "sku": "SPU-SOD-NAR-330",
+            "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "seller": { "@id": "https://www.speedup.com/#organization" } }
+          }
+        },
+
+        {
+          "@type": "ListItem", "position": 11,
+          "item": {
+            "@type": "Product", "name": "Speed Up Soda Mulberry 330ml",
+            "description": "Geleneksel Anadolu karadutu lezzeti. Siyah havuç konsantresi ile doğal renk.",
+            "brand": { "@type": "Brand", "name": "Speed Up" },
+            "manufacturer": { "@id": "https://www.speedup.com/#organization" },
+            "image": "https://www.speedup.com/assets/images/soda-mulberry.png", "sku": "SPU-SOD-MUL-330",
+            "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "seller": { "@id": "https://www.speedup.com/#organization" } }
+          }
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "Product",
+            "name": "Speed Up ISO-Fruit 500ml",
+            "description": "Karışık Meyve Aromalı İzotonik Spor İçeceği. Sodyum 50mg, Potasyum 12.5mg, Kalsiyum 1.3mg, Magnezyum 0.6mg. 17 kcal/100ml, kafeinsiz.",
+            "brand": { "@type": "Brand", "name": "Speed Up" },
+            "manufacturer": { "@id": "https://www.speedup.com/#organization" },
+            "image": "https://www.speedup.com/assets/images/iso-fruit.png",
+            "sku": "SPU-ISO-FRUIT-500",
+            "additionalProperty": [
+              { "@type": "PropertyValue", "name": "Sodyum", "value": "50mg/100ml" },
+              { "@type": "PropertyValue", "name": "Potasyum", "value": "12.5mg/100ml" },
+              { "@type": "PropertyValue", "name": "Kafein", "value": "0 — Kafeinsiz" }
+            ],
+            "nutrition": {
+              "@type": "NutritionInformation",
+              "servingSize": "100ml",
+              "calories": "17 calories",
+              "sugarContent": "3.9g",
+              "carbohydrateContent": "3.9g",
+              "sodiumContent": "50mg"
+            },
+            "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "seller": { "@id": "https://www.speedup.com/#organization" } }
+          }
+        },
+
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@type": "Product",
+            "name": "Speed Up ISO-Citrus 500ml",
+            "description": "Portakal Aromalı İzotonik Spor İçeceği. Mineral tuzlar ve elektrolit dengesi. 16 kcal/100ml, kafeinsiz.",
+            "brand": { "@type": "Brand", "name": "Speed Up" },
+            "manufacturer": { "@id": "https://www.speedup.com/#organization" },
+            "image": "https://www.speedup.com/assets/images/iso-citrus.png",
+            "sku": "SPU-ISO-CIT-500",
+            "offers": { "@type": "Offer", "availability": "https://schema.org/InStock", "seller": { "@id": "https://www.speedup.com/#organization" } }
+          }
+        }
+
+      ]
+    }
+  ]
+}
+</script>
+
+
+<!-- ================================================================
+     BÖLÜM 3: KURUMSAL SAYFA
+     /kurumsal/index.html
+================================================================= -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://www.speedup.com/kurumsal/index.html#webpage",
+      "url": "https://www.speedup.com/kurumsal/index.html",
+      "name": "Kurumsal | Speed Up",
+      "description": "ULU FOOD 2010 yılından bu yana temel gıda alanında faaliyet göstermektedir. IFS Gıda, HACCP ve Helal sertifikalı entegre üretim döngüsü. Misyon: potansiyeli zirveye taşımak. Vizyon: küresel pazarda standartları belirlemek.",
+      "isPartOf": { "@id": "https://www.speedup.com/#website" },
+      "about": { "@id": "https://www.speedup.com/#organization" },
+      "publisher": { "@id": "https://www.speedup.com/#organization" },
+      "inLanguage": "tr",
+      "dateModified": "2026-03-11",
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.speedup.com/tr/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "Kurumsal", "item": "https://www.speedup.com/kurumsal/index.html" }
+        ]
+      }
+    },
+    {
+      "@type": "Corporation",
+      "@id": "https://www.speedup.com/#corporation",
+      "name": "Speed Up / UluFood",
+      "legalName": "Ulu Trading - UluFood Şirketler Grubu",
+      "url": "https://www.speedup.com",
+      "logo": "https://www.speedup.com/assets/images/logo.png",
+      "foundingDate": "2010",
+      "foundingLocation": { "@type": "Place", "name": "İstanbul, Türkiye" },
+      "description": "ULU FOOD 2010 yılından bu yana temel gıda ve hazır gıda alanında geniş deneyime sahiptir. Tamamen entegre üretim döngüsü, IFS Gıda, HACCP ve Helal gereksinimleri ile kaliteyi tüm aşamalarda kontrol eder.",
+      "slogan": "Unleash Your Energy",
+      "numberOfEmployees": { "@type": "QuantitativeValue", "minValue": 100, "maxValue": 500 },
+      "hasCredential": [
+        { "@type": "EducationalOccupationalCredential", "name": "FSSC 22000" },
+        { "@type": "EducationalOccupationalCredential", "name": "HACCP" },
+        { "@type": "EducationalOccupationalCredential", "name": "IFS Food" },
+        { "@type": "EducationalOccupationalCredential", "name": "Helal Sertifikası" },
+        { "@type": "EducationalOccupationalCredential", "name": "ISO 22000" },
+        { "@type": "EducationalOccupationalCredential", "name": "GMP" }
+      ]
+    }
+  ]
+}
+</script>
+
+
+<!-- ================================================================
+     BÖLÜM 4: İHRACAT SAYFASI
+     /ihracat/index.html
+================================================================= -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.speedup.com/ihracat/index.html#webpage",
+      "url": "https://www.speedup.com/ihracat/index.html",
+      "name": "Global İhracat ve Operasyon | Speed Up",
+      "description": "Speed Up enerji içeceği 45+ ülkede ve 6 kıtada global dağıtım ağımızla dünyayı enerjilendiriyor. Günlük 1.500.000+ kutu kapasitesi, 20.000 m² lojistik alan, Endüstri 4.0 standartları. GULFOOD Dubai, ANUGA Almanya, SIAL Paris fuar varlığı.",
+      "isPartOf": { "@id": "https://www.speedup.com/#website" },
+      "about": { "@id": "https://www.speedup.com/#organization" },
+      "publisher": { "@id": "https://www.speedup.com/#organization" },
+      "inLanguage": "tr",
+      "dateModified": "2026-03-11",
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.speedup.com/tr/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "İhracat", "item": "https://www.speedup.com/ihracat/index.html" }
+        ]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.speedup.com/ihracat/#service",
+      "name": "Speed Up Global İhracat ve Dağıtım",
+      "alternateName": "Speed Up Global Export & Distribution",
+      "description": "Speed Up enerji içeceğinin 45+ ülkeye ihracat, uluslararası distribütörlük ve global lojistik hizmetleri. Günlük 1.500.000+ adet kutu kapasitesi, 20.000m² sıcaklık kontrollü depo, global limanlara 12 saat mesafe.",
+      "provider": { "@id": "https://www.speedup.com/#organization" },
+      "serviceType": "Export & International Distribution",
+      "areaServed": [
+        { "@type": "Place", "name": "Europe" },
+        { "@type": "Place", "name": "Middle East" },
+        { "@type": "Place", "name": "Africa" },
+        { "@type": "Place", "name": "Asia" },
+        { "@type": "Place", "name": "Americas" },
+        { "@type": "Place", "name": "Oceania" }
+      ],
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://www.speedup.com/ihracat/index.html",
+        "serviceEmail": "export@speedup.com",
+        "availableLanguage": ["Turkish","English","German","French","Spanish","Portuguese","Indonesian"]
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "İhracat Kataloğu",
+        "url": "https://www.speedup.com/ihracat/index.html"
+      },
+      "additionalProperty": [
+        { "@type": "PropertyValue", "name": "Günlük Üretim Kapasitesi", "value": "1.500.000+ kutu" },
+        { "@type": "PropertyValue", "name": "Depo Alanı", "value": "20.000 m²" },
+        { "@type": "PropertyValue", "name": "İhracat Yapılan Ülke Sayısı", "value": "45+" },
+        { "@type": "PropertyValue", "name": "Faaliyet Gösterilen Kıta Sayısı", "value": "6" },
+        { "@type": "PropertyValue", "name": "Üretim Standardı", "value": "Endüstri 4.0" }
+      ]
+    }
+  ]
+}
+</script>
+
+
+<!-- ================================================================
+     BÖLÜM 5: SÜRDÜRÜLEBİLİRLİK SAYFASI
+     /surdurulebilirlik/index.html
+================================================================= -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.speedup.com/surdurulebilirlik/index.html#webpage",
+      "url": "https://www.speedup.com/surdurulebilirlik/index.html",
+      "name": "Sürdürülebilirlik | Speed Up",
+      "description": "UluFood modern uygulamaları: Güneş enerjisi, doğal gaz, atık yönetimi, su arıtma, A++ enerji verimliliği. Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile uyumlu. FSSC 22000 sertifikalı.",
+      "isPartOf": { "@id": "https://www.speedup.com/#website" },
+      "about": { "@id": "https://www.speedup.com/#organization" },
+      "publisher": { "@id": "https://www.speedup.com/#organization" },
+      "inLanguage": "tr",
+      "dateModified": "2026-03-11",
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.speedup.com/tr/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "Sürdürülebilirlik", "item": "https://www.speedup.com/surdurulebilirlik/index.html" }
+        ]
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "name": "Sürdürülebilirlik Uygulamaları",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Hava Kalitesi — Doğal gaz ve güneş enerjisi kullanımı ile CO2 emisyonu azaltımı" },
+          { "@type": "ListItem", "position": 2, "name": "Çöp Yönetimi — Karton, metal ve palet geri dönüşümü" },
+          { "@type": "ListItem", "position": 3, "name": "Su Yönetimi — Atık su arıtma ve filtreleme sistemleri" },
+          { "@type": "ListItem", "position": 4, "name": "Enerji Tasarrufu — A++ motorlar ve LED aydınlatma" },
+          { "@type": "ListItem", "position": 5, "name": "Çevresel Sistemler — Tüm lokasyonlarda tam zamanlı uyum projeleri" }
+        ]
+      }
+    }
+  ]
+}
+</script>
+
+
+<!-- ================================================================
+     BÖLÜM 6: İLETİŞİM SAYFASI
+     /iletisim/index.html
+================================================================= -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ContactPage",
+      "@id": "https://www.speedup.com/iletisim/index.html#webpage",
+      "url": "https://www.speedup.com/iletisim/index.html",
+      "name": "İletişim | Speed Up",
+      "description": "Speed Up global ihracat ve genel müdürlük iletişim bilgileri. E-posta: export@speedup.com. İhracat talepleri, distribütörlük ve iş birliği için bizimle iletişime geçin.",
+      "isPartOf": { "@id": "https://www.speedup.com/#website" },
+      "about": { "@id": "https://www.speedup.com/#organization" },
+      "publisher": { "@id": "https://www.speedup.com/#organization" },
+      "inLanguage": "tr",
+      "dateModified": "2026-03-11",
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.speedup.com/tr/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "İletişim", "item": "https://www.speedup.com/iletisim/index.html" }
+        ]
+      }
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.speedup.com/#localbusiness",
+      "name": "Speed Up — UluFood Genel Müdürlük",
+      "image": "https://www.speedup.com/assets/images/logo.png",
+      "url": "https://www.speedup.com",
+      "email": "export@speedup.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "İstanbul",
+        "addressCountry": "TR"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      ],
+      "currenciesAccepted": "USD, EUR, TRY",
+      "paymentAccepted": "Bank Transfer, Letter of Credit",
+      "priceRange": "$$",
+      "areaServed": "Worldwide"
+    }
+  ]
+}
+</script>
+
+
+<!-- ================================================================
+     BÖLÜM 7: YASAL / GİZLİLİK SAYFASI
+     /yasal/index.html
+================================================================= -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.speedup.com/yasal/index.html#webpage",
+      "url": "https://www.speedup.com/yasal/index.html",
+      "name": "Yasal Bilgilendirme & Gizlilik Bildirimi | Speed Up",
+      "description": "SpeedUp Gizlilik Merkezi: Statik mimari güvenliği, sıfır veritabanı politikası, TLS 1.3 ve AES-256 bit şifreleme, KVKK aydınlatma metni, etik çerez politikası. Tüm haklar Ulu Trading-UluFood Şirketler Grubu'na aittir.",
+      "isPartOf": { "@id": "https://www.speedup.com/#website" },
+      "about": { "@id": "https://www.speedup.com/#organization" },
+      "publisher": { "@id": "https://www.speedup.com/#organization" },
+      "inLanguage": "tr",
+      "dateModified": "2026-03-11",
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.speedup.com/tr/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "Yasal Bilgilendirme", "item": "https://www.speedup.com/yasal/index.html" }
+        ]
+      }
+    }
+  ]
+}
+</script>
+
+
+<!-- ================================================================
+     BÖLÜM 8: SAĞLIK & SSS SAYFASI
+     /saglik-sss/index.html
+     NOT: dil.js bu sayfaya müdahale etmiyor (saglik/sss check'i var)
+================================================================= -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://www.speedup.com/saglik-sss/index.html#webpage",
+      "url": "https://www.speedup.com/saglik-sss/index.html",
+      "name": "Sağlık & SSS | Speed Up",
+      "description": "SpeedUp Sağlık ve Güvenlik Protokolü: Teknik analizler, laboratuvar raporları ve ürün içerikleri hakkında 30 soruda şeffaf bilgilendirme. EFSA ve FDA onaylı formülasyon.",
+      "isPartOf": { "@id": "https://www.speedup.com/#website" },
+      "about": { "@id": "https://www.speedup.com/#organization" },
+      "publisher": { "@id": "https://www.speedup.com/#organization" },
+      "inLanguage": "tr",
+      "dateModified": "2026-03-11",
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://www.speedup.com/tr/index.html" },
+          { "@type": "ListItem", "position": 2, "name": "Sağlık & SSS", "item": "https://www.speedup.com/saglik-sss/index.html" }
+        ]
+      }
+    },
+
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.speedup.com/saglik-sss/index.html#faq",
+      "name": "Speed Up Bilgi Bankası — 30 Soru",
+      "mainEntity": [
+        { "@type": "Question", "name": "Speed Up nerede üretiliyor?", "acceptedAnswer": { "@type": "Answer", "text": "Türkiye'de AB standartlarında, yüksek teknolojiye sahip ISO 22000 ve GMP sertifikalı tesislerde üretilmektedir." } },
+        { "@type": "Question", "name": "Speed Up'ta ne kadar kafein var?", "acceptedAnswer": { "@type": "Answer", "text": "Speed Up Original 150mg/L kafein içerir. Bu miktar EFSA ve Türk Gıda Kodeksi standartlarına tam uyumludur. 250ml kuta yaklaşık 37.5mg kafein düşer." } },
+        { "@type": "Question", "name": "Taurin hayvansal mıdır?", "acceptedAnswer": { "@type": "Answer", "text": "Hayır, Speed Up'ta kullanılan taurin tamamen sentetik yollarla üretilir ve hayvansal içermez. Vegan uygundur." } },
+        { "@type": "Question", "name": "Raf ömrü ne kadardır?", "acceptedAnswer": { "@type": "Answer", "text": "Uygun saklama koşullarında üretim tarihinden itibaren 24 aydır. Serin ve güneş ışığından uzak yerde muhafaza edilmelidir." } },
+        { "@type": "Question", "name": "Speed Up çocuklar için uygun mudur?", "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Yüksek kafein içeriği (150mg/L) nedeniyle 18 yaş altı bireylere önerilmez. Ayrıca hamileler, emziren anneler ve kalp rahatsızlığı olanlar tüketmemelidir." } },
+        { "@type": "Question", "name": "Günlük tüketim limiti nedir?", "acceptedAnswer": { "@type": "Answer", "text": "Sağlıklı bir yetişkin için günlük maksimum 500ml (2 kutu 250ml) tüketim önerilir." } },
+        { "@type": "Question", "name": "Speed Up alkol ile karıştırılabilir mi?", "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Speed Up enerji içeceği alkol ile karıştırılmamalı veya birlikte tüketilmemelidir." } },
+        { "@type": "Question", "name": "Speed Up Sugarfree şekersiz midir?", "acceptedAnswer": { "@type": "Answer", "text": "Evet. Speed Up Sugarfree 0g şeker, yalnızca 3 kcal/100ml içerir. Tatlandırıcı olarak sukraloz ve asesülfam K kullanılmaktadır." } },
+        { "@type": "Question", "name": "Speed Up izotonik ürünler kafein içeriyor mu?", "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Speed Up ISO-Fruit ve ISO-Citrus serileri %100 kafeinsizdir. Gazoz serisi de kafeinsizdir (Cola hariç maksimum 150mg/L)." } },
+        { "@type": "Question", "name": "Speed Up helal sertifikalı mı?", "acceptedAnswer": { "@type": "Answer", "text": "Evet. Speed Up Helal sertifikalıdır ve Orta Doğu ile Afrika pazarlarında aktif olarak dağıtılmaktadır." } },
+        { "@type": "Question", "name": "İhracat ve distribütörlük için nasıl başvurabilirim?", "acceptedAnswer": { "@type": "Answer", "text": "export@speedup.com adresine e-posta göndererek veya iletisim sayfasındaki formu doldurarak ihracat ve distribütörlük taleplerinizi iletebilirsiniz." } },
+        { "@type": "Question", "name": "Şeker kaynağı nedir, mısır şurubu (NBŞ) kullanılıyor mu?", "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Speed Up ürünlerinde yalnızca yüksek kaliteli sakkaroz ve glukoz kullanılır. Mısır bazlı yüksek früktozlu şurup (NBŞ/HFCS) içermez." } },
+        { "@type": "Question", "name": "B vitaminlerinin rolü nedir?", "acceptedAnswer": { "@type": "Answer", "text": "Speed Up'ta bulunan B3 (Niasin), B5 (Pantotenik asit), B6 ve B12 vitaminleri enerji metabolizmasına katkıda bulunur." } },
+        { "@type": "Question", "name": "Speed Up Gazoz çocuklar için uygun mudur?", "acceptedAnswer": { "@type": "Answer", "text": "Evet. Gazoz serisi (Cola hariç) kafein ve taurin içermediği için tüm yaş gruplarına uygundur." } },
+        { "@type": "Question", "name": "Ürünler glutensiz ve vegan mıdır?", "acceptedAnswer": { "@type": "Answer", "text": "Evet. Speed Up ürünleri Glutensiz, Vegan ve GDO'suzdur. Alerjen içermez." } }
+      ]
+    }
+  ]
+}
+</script>
+
+
+<!-- ================================================================
+     BÖLÜM 9: dil.js ile TAMAMEN ENTEGRE DİNAMİK LD+JSON SİSTEMİ
+     Bu kodu dil.js dosyanıza ekleyin veya ayrı bir schema.js olarak
+     <script src="../assets/js/schema.js"> ile yükleyin.
+     
+     KULLANIM: Her iç sayfanın <head>'inde:
+     <script type="application/ld+json" id="dynamic-schema"></script>
+     
+     dil.js'deki applyLanguage() fonksiyonuna injectSchema(lang) çağrısı ekleyin.
+================================================================= -->
+<script>
+/*
+ * SpeedUp Dynamic Schema Injector
+ * dil.js'e entegre edilecek veya schema.js olarak yüklenecek.
+ * applyLanguage(lang) fonksiyonunun sonuna injectSchema(lang) ekleyin.
+ */
+
+const schemaData = {
+
+  // --- PAGE META (Tüm diller için sayfa başlıkları ve açıklamaları) ---
+  pageMeta: {
+    urunler: {
+      tr: { name: "Ürünler | Limitsiz Enerji — Speed Up", desc: "Speed Up ürün ailesi: Enerji, Gazoz ve İzotonik Performans içecekleri." },
+      en: { name: "Products | Limitless Energy — Speed Up", desc: "Speed Up product family: Energy, Soda and Isotonic Performance drinks." },
+      de: { name: "Produkte | Grenzenlose Energie — Speed Up", desc: "Speed Up Produktfamilie: Energie, Soda und Isotonische Performance-Getränke." },
+      fr: { name: "Produits | Énergie Sans Limite — Speed Up", desc: "Gamme Speed Up : Boissons énergisantes, Sodas et Performance Isotonique." },
+      es: { name: "Productos | Energía Sin Límites — Speed Up", desc: "Gama Speed Up: Bebidas Energéticas, Refrescos y Rendimiento Isotónico." },
+      pt: { name: "Produtos | Energia Sem Limites — Speed Up", desc: "Gama de produtos Speed Up: Bebidas energéticas, refrigerantes e bebidas isotónicas." },
+      id: { name: "Produk | Energi Tanpa Batas — Speed Up", desc: "Keluarga produk Speed Up: Minuman Energi, Soda, dan Performa Isotonik." }
+    },
+    kurumsal: {
+      tr: { name: "Kurumsal | Speed Up", desc: "ULU FOOD 2010'dan bu yana IFS Gıda, HACCP ve Helal sertifikalı üretim." },
+      en: { name: "Corporate | Speed Up", desc: "ULU FOOD has extensive experience since 2010 with IFS Food, HACCP and Halal certifications." },
+      de: { name: "Unternehmen | Speed Up", desc: "ULU FOOD seit 2010 mit IFS Food, HACCP und Halal-Zertifizierungen." },
+      fr: { name: "Entreprise | Speed Up", desc: "ULU FOOD depuis 2010 avec certifications IFS Food, HACCP et Halal." },
+      es: { name: "Corporativo | Speed Up", desc: "ULU FOOD desde 2010 con certificaciones IFS Food, HACCP y Halal." },
+      pt: { name: "Institucional | Speed Up", desc: "ULU FOOD desde 2010 com certificações IFS Food, HACCP e Halal." },
+      id: { name: "Perusahaan | Speed Up", desc: "ULU FOOD sejak 2010 dengan sertifikasi IFS Food, HACCP dan Halal." }
+    },
+    ihracat: {
+      tr: { name: "Global İhracat ve Operasyon | Speed Up", desc: "Speed Up enerji içeceği 45+ ülkede ve 6 kıtada global dağıtım ağımızla dünyayı enerjilendiriyor." },
+      en: { name: "Global Export and Operations | Speed Up", desc: "Speed Up energy drink powers the world with our global distribution network in 45+ countries and 6 continents." },
+      de: { name: "Globaler Export & Betrieb | Speed Up", desc: "Speed Up Energydrink versorgt die Welt in 45+ Ländern und 6 Kontinenten." },
+      fr: { name: "Exportation et Opérations Globales | Speed Up", desc: "Speed Up boisson énergisante alimente le monde dans 45+ pays et 6 continents." },
+      es: { name: "Exportación y Operaciones Globales | Speed Up", desc: "Speed Up bebida energética impulsa el mundo en más de 45 países y 6 continentes." },
+      pt: { name: "Exportação Global e Operações | Speed Up", desc: "Speed Up bebida energética alimenta o mundo em 45+ países e 6 continentes." },
+      id: { name: "Ekspor dan Operasi Global | Speed Up", desc: "Minuman energi Speed Up menjangkau dunia di 45+ negara dan 6 benua." }
+    },
+    surdurulebilirlik: {
+      tr: { name: "Sürdürülebilirlik | Speed Up", desc: "UluFood çevre yönetimi: Güneş enerjisi, atık yönetimi, su arıtma, BM Sürdürülebilir Kalkınma hedefleri." },
+      en: { name: "Sustainability | Speed Up", desc: "UluFood environmental management: Solar energy, waste management, water treatment, UN SDGs." },
+      de: { name: "Nachhaltigkeit | Speed Up", desc: "UluFood Umweltmanagement: Solarenergie, Abfallmanagement, Wasseraufbereitung, UN SDGs." },
+      fr: { name: "Durabilité | Speed Up", desc: "Gestion environnementale UluFood: énergie solaire, gestion des déchets, traitement de l'eau, ODD ONU." },
+      es: { name: "Sostenibilidad | Speed Up", desc: "Gestión ambiental UluFood: energía solar, gestión de residuos, tratamiento del agua, ODS ONU." },
+      pt: { name: "Sustentabilidade | Speed Up", desc: "Gestão ambiental UluFood: energia solar, gestão de resíduos, tratamento de água, ODS ONU." },
+      id: { name: "Keberlanjutan | Speed Up", desc: "Manajemen lingkungan UluFood: energi surya, pengelolaan sampah, pengolahan air, SDGs PBB." }
+    },
+    iletisim: {
+      tr: { name: "İletişim | Speed Up", desc: "Speed Up ihracat ve genel müdürlük iletişim bilgileri. E-posta: export@speedup.com" },
+      en: { name: "Contact | Speed Up", desc: "Speed Up export and headquarters contact. Email: export@speedup.com" },
+      de: { name: "Kontakt | Speed Up", desc: "Speed Up Export und Hauptsitz Kontakt. E-Mail: export@speedup.com" },
+      fr: { name: "Contact | Speed Up", desc: "Contact exportation et siège Speed Up. E-mail: export@speedup.com" },
+      es: { name: "Contacto | Speed Up", desc: "Contacto exportación y sede Speed Up. Email: export@speedup.com" },
+      pt: { name: "Contato | Speed Up", desc: "Contato exportação e sede Speed Up. E-mail: export@speedup.com" },
+      id: { name: "Kontak | Speed Up", desc: "Kontak ekspor dan kantor pusat Speed Up. Email: export@speedup.com" }
+    },
+    yasal: {
+      tr: { name: "Yasal Bilgilendirme | Speed Up", desc: "KVKK aydınlatma metni, gizlilik politikası, çerez politikası. Statik mimari ile sıfır veri depolama." },
+      en: { name: "Legal Information | Speed Up", desc: "GDPR compliance, privacy policy, cookie policy. Zero data storage with static architecture." },
+      de: { name: "Rechtliche Hinweise | Speed Up", desc: "DSGVO-Konformität, Datenschutzerklärung, Cookie-Richtlinie. Null-Datenspeicherung." },
+      fr: { name: "Mentions Légales | Speed Up", desc: "Conformité RGPD, politique de confidentialité, politique de cookies. Zéro stockage de données." },
+      es: { name: "Información Legal | Speed Up", desc: "Cumplimiento RGPD, política de privacidad, política de cookies. Almacenamiento cero de datos." },
+      pt: { name: "Informações Legais | Speed Up", desc: "Conformidade RGPD, política de privacidade, política de cookies. Armazenamento zero de dados." },
+      id: { name: "Informasi Hukum | Speed Up", desc: "Kepatuhan GDPR, kebijakan privasi, kebijakan cookie. Penyimpanan data nol." }
+    },
+    "saglik-sss": {
+      tr: { name: "Sağlık & SSS | Speed Up", desc: "SpeedUp Sağlık ve Güvenlik Protokolü: 30 soruda teknik analiz, laboratuvar raporu ve ürün içerik bilgisi." },
+      en: { name: "Health & FAQ | Speed Up", desc: "SpeedUp Health & Safety Protocol: Technical analysis, lab reports and ingredient info in 30 questions." },
+      de: { name: "Gesundheit & FAQ | Speed Up", desc: "SpeedUp Gesundheits- & Sicherheitsprotokoll: Technische Analysen und Laborberichte in 30 Fragen." },
+      fr: { name: "Santé & FAQ | Speed Up", desc: "Protocole Santé & Sécurité SpeedUp: Analyses techniques et rapports de laboratoire en 30 questions." },
+      es: { name: "Salud & FAQ | Speed Up", desc: "Protocolo de Salud & Seguridad SpeedUp: Análisis técnicos e informes de laboratorio en 30 preguntas." },
+      pt: { name: "Saúde & FAQ | Speed Up", desc: "Protocolo de Saúde & Segurança SpeedUp: Análises técnicas e relatórios de laboratório em 30 perguntas." },
+      id: { name: "Kesehatan & FAQ | Speed Up", desc: "Protokol Kesehatan & Keselamatan SpeedUp: Analisis teknis dan laporan laboratorium dalam 30 pertanyaan." }
+    }
+  },
+
+  // --- URL MAP (Sayfa -> URL) ---
+  pageUrls: {
+    urunler:          "https://www.speedup.com/urunler/index.html",
+    kurumsal:         "https://www.speedup.com/kurumsal/index.html",
+    ihracat:          "https://www.speedup.com/ihracat/index.html",
+    surdurulebilirlik:"https://www.speedup.com/surdurulebilirlik/index.html",
+    iletisim:         "https://www.speedup.com/iletisim/index.html",
+    yasal:            "https://www.speedup.com/yasal/index.html",
+    "saglik-sss":     "https://www.speedup.com/saglik-sss/index.html"
+  },
+
+  // --- BREADCRUMB LABEL MAP (Dil -> Sayfa -> Label) ---
+  breadcrumbLabels: {
+    tr: { urunler:"Ürünler", kurumsal:"Kurumsal", ihracat:"İhracat", surdurulebilirlik:"Sürdürülebilirlik", iletisim:"İletişim", yasal:"Yasal Bilgilendirme", "saglik-sss":"Sağlık & SSS" },
+    en: { urunler:"Products", kurumsal:"Corporate", ihracat:"Export", surdurulebilirlik:"Sustainability", iletisim:"Contact", yasal:"Legal Information", "saglik-sss":"Health & FAQ" },
+    de: { urunler:"Produkte", kurumsal:"Unternehmen", ihracat:"Export", surdurulebilirlik:"Nachhaltigkeit", iletisim:"Kontakt", yasal:"Rechtliches", "saglik-sss":"Gesundheit & FAQ" },
+    fr: { urunler:"Produits", kurumsal:"Entreprise", ihracat:"Exportation", surdurulebilirlik:"Durabilité", iletisim:"Contact", yasal:"Mentions Légales", "saglik-sss":"Santé & FAQ" },
+    es: { urunler:"Productos", kurumsal:"Corporativo", ihracat:"Exportación", surdurulebilirlik:"Sostenibilidad", iletisim:"Contacto", yasal:"Legal", "saglik-sss":"Salud & FAQ" },
+    pt: { urunler:"Produtos", kurumsal:"Institucional", ihracat:"Exportação", surdurulebilirlik:"Sustentabilidade", iletisim:"Contato", yasal:"Legal", "saglik-sss":"Saúde & FAQ" },
+    id: { urunler:"Produk", kurumsal:"Perusahaan", ihracat:"Ekspor", surdurulebilirlik:"Keberlanjutan", iletisim:"Kontak", yasal:"Hukum", "saglik-sss":"Kesehatan & FAQ" }
+  }
+};
+
+/**
+ * Mevcut sayfayı URL'den algılar.
+ * /urunler/index.html -> "urunler"
+ */
+function detectCurrentPage() {
+  const path = window.location.pathname.toLowerCase();
+  const pages = ["urunler","kurumsal","ihracat","surdurulebilirlik","iletisim","yasal","saglik-sss"];
+  for (const p of pages) {
+    if (path.includes(p)) return p;
+  }
+  return null;
+}
+
+/**
+ * Ana inject fonksiyonu.
+ * dil.js'deki applyLanguage(lang) sonuna ekleyin:
+ *   injectSchema(lang);
+ */
+function injectSchema(lang) {
+  const page = detectCurrentPage();
+  if (!page) return; // Ana sayfa için çalışmaz
+
+  const safeLang = (schemaData.pageMeta[page] && schemaData.pageMeta[page][lang]) ? lang : 'tr';
+  const meta = schemaData.pageMeta[page][safeLang];
+  const pageUrl = schemaData.pageUrls[page];
+  const bcLabel = (schemaData.breadcrumbLabels[safeLang] || schemaData.breadcrumbLabels['tr'])[page];
+  const homeLabel = { tr:"Ana Sayfa", en:"Home", de:"Startseite", fr:"Accueil", es:"Inicio", pt:"Início", id:"Beranda" }[safeLang] || "Home";
+  const homeUrl = "https://www.speedup.com/" + safeLang + "/index.html";
+
+  const schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": pageUrl + "#webpage",
+        "url": pageUrl,
+        "name": meta.name,
+        "description": meta.desc,
+        "inLanguage": safeLang,
+        "isPartOf": { "@id": "https://www.speedup.com/#website" },
+        "about": { "@id": "https://www.speedup.com/#organization" },
+        "publisher": { "@id": "https://www.speedup.com/#organization" },
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": homeLabel, "item": homeUrl },
+            { "@type": "ListItem", "position": 2, "name": bcLabel,   "item": pageUrl }
+          ]
+        }
+      }
+    ]
+  };
+
+  // Varsa eskiyi kaldır
+  const existing = document.querySelector('script[data-schema-dynamic]');
+  if (existing) existing.remove();
+
+  const el = document.createElement('script');
+  el.type = 'application/ld+json';
+  el.setAttribute('data-schema-dynamic', 'true');
+  el.textContent = JSON.stringify(schema, null, 2);
+  document.head.appendChild(el);
+}
+
+// DOMContentLoaded'da otomatik çalıştır (dil.js zaten applyLanguage çağırıyor)
+document.addEventListener('DOMContentLoaded', function() {
+  const savedLang = localStorage.getItem('selectedLang') || 'tr';
+  injectSchema(savedLang);
+});
+</script>
+
+
+<!-- ================================================================
+     BÖLÜM 10: HER İÇ SAYFANIN <head>'ine EKLENECEKLERİN LİSTESİ
+
+     A) STATİK ŞEMALAR (Sayfa tipine göre ilgili bloğu kopyala-yapıştır):
+        - Bölüm 1: Tüm sayfalarda var (Organization + WebSite)
+        - Bölüm 2: Yalnızca /urunler/index.html
+        - Bölüm 3: Yalnızca /kurumsal/index.html
+        - Bölüm 4: Yalnızca /ihracat/index.html
+        - Bölüm 5: Yalnızca /surdurulebilirlik/index.html
+        - Bölüm 6: Yalnızca /iletisim/index.html
+        - Bölüm 7: Yalnızca /yasal/index.html
+        - Bölüm 8: Yalnızca /saglik-sss/index.html
+
+     B) DİNAMİK ŞEMA (Bölüm 9):
+        schema.js olarak /assets/js/ içine kaydet ve her iç sayfaya ekle:
+        <script src="../assets/js/schema.js"></script>
+        
+        dil.js'deki applyLanguage() fonksiyonunun EN SONUNA şunu ekle:
+        injectSchema(lang);
+
+     C) HREFLANG ETİKETLERİ (Her iç sayfanın <head>'ine):
+        <link rel="alternate" hreflang="tr" href="https://www.speedup.com/[SAYFA]/index.html" />
+        <link rel="alternate" hreflang="x-default" href="https://www.speedup.com/[SAYFA]/index.html" />
+        
+        NOT: İç sayfalar tek URL'dir, dil.js ile çalışır.
+        Ana sayfalar (/tr/, /en/, /de/ vb.) için sitemap.xml'deki
+        hreflang yapısı zaten doğru kurulmuş.
+
+     D) OG META (Her iç sayfa için <head>'e):
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Speed Up Energy Drink" />
+        <meta property="og:image" content="https://www.speedup.com/assets/images/logo.png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:site" content="@speedupdrink" />
+================================================================= -->
